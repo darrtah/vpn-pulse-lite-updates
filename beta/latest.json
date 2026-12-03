@@ -1,10 +1,10 @@
 {
     "schema":  1,
     "packageName":  "ru.vpnpulse.lite.beta",
-    "versionCode":  26,
-    "versionName":  "1.1.0-beta25",
-    "apkUrl":  "https://darrtah.github.io/vpn-pulse-lite-updates/beta/vpn-pulse-lite-26.apk",
-    "sha256":  "6bcfef112b0716b1efb7eb381b6a9992e78ea7716dc13e29d4a23ea59bd39b6b",
-    "sizeBytes":  72156,
-    "notes":  "Beta25: headset battery text uses Windows colors (0-20 red, 21-50 yellow, 51-100 green)."
+    "versionCode":  27,
+    "versionName":  "1.1.0-beta26",
+    "apkUrl":  "https://darrtah.github.io/vpn-pulse-lite-updates/beta/vpn-pulse-lite-27.apk",
+    "sha256":  "84b8174538503e7c3775a4bd4d5e896c8cdb6729334d952c6f1129068b77cbb4",
+    "sizeBytes":  77476,
+    "notes":  "Beta26: separate VPN and Internet faults; exclude simultaneous outages from VPN uptime."
 }
